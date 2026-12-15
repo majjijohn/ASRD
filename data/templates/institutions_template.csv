@@ -1,0 +1,4 @@
+institution_id,official_code,official_name_en,official_name_te,category,subcategory,district_id,mandal_id,village_name_en,address,public_phone,office_hours,services,latitude,longitude,website,source_url,verification_status,notes
+# Allowed categories: mandal_office, police_station, hospital, school, degree_college, intermediate_college, gram_panchayat
+# Allowed verification_status: unverified, submitted, verified, needs_review, inactive
+# Never put personal phone numbers, Aadhaar numbers, or unverified social media numbers. Use "Not published" when unavailable.

@@ -1,0 +1,12 @@
+mandal_id,district_id,official_mandal_code,official_name_en,official_name_te,headquarters_en,headquarters_te,pincode,latitude,longitude,source_url,boundary_status
+mdl-ananthagiri,asr-district,DRAFT-ANANTHAGIRI,Ananthagiri,అనంతగిరి,Ananthagiri,అనంతగిరి,535145,18.2259,83.0053,https://allurisitharamaraju.ap.gov.in,draft_pending_go_confirmation
+mdl-araku-valley,asr-district,DRAFT-ARAKU,Araku Valley,అరకు లోయ,Araku Valley,అరకు లోయ,531151,18.3273,82.8775,https://allurisitharamaraju.ap.gov.in,draft_pending_go_confirmation
+mdl-chintapalli,asr-district,DRAFT-CHINTAPALLI,Chinthapalli,చింతపల్లి,Chinthapalli,చింతపల్లి,531111,17.8712,82.3547,https://allurisitharamaraju.ap.gov.in,draft_pending_go_confirmation
+mdl-dumbriguda,asr-district,DRAFT-DUMBRIGUDA,Dumbriguda,డుంబ్రిగుడ,Dumbriguda,డుంబ్రిగుడ,531151,18.2889,82.7795,https://allurisitharamaraju.ap.gov.in,draft_pending_go_confirmation
+mdl-g-madugula,asr-district,DRAFT-GMADUGULA,G. Madugula (G.K. Veedhi / Gangaraju Madugula),జి. మాడుగుల,G. Madugula,జి. మాడుగుల,531029,17.9912,82.4971,https://allurisitharamaraju.ap.gov.in,draft_pending_go_confirmation
+mdl-gk-veedhi,asr-district,DRAFT-GKVEEDHI,G.K. Veedhi (Geddamaddula Konda Veedhi),జి.కె. వీధి (గూడెం కొత్త వీధి),G.K. Veedhi,జి.కె. వీధి,531133,17.8568,82.1921,https://allurisitharamaraju.ap.gov.in,draft_pending_go_confirmation
+mdl-hukumpeta,asr-district,DRAFT-HUKUMPETA,Hukumpeta,హుకుంపేట,Hukumpeta,హుకుంపేట,531077,18.1462,82.7429,https://allurisitharamaraju.ap.gov.in,draft_pending_go_confirmation
+mdl-koyyuru,asr-district,DRAFT-KOYYURU,Koyyuru,కొయ్యూరు,Koyyuru,కొయ్యూరు,531087,17.6584,82.2266,https://allurisitharamaraju.ap.gov.in,draft_pending_go_confirmation
+mdl-munchingiputtu,asr-district,DRAFT-MUNCHINGIPUTTU,Munchangiputtu (Munchingput),ముంచింగిపుట్టు,Munchangiputtu,ముంచింగిపుట్టు,531040,18.3592,82.5219,https://allurisitharamaraju.ap.gov.in,draft_pending_go_confirmation
+mdl-paderu,asr-district,DRAFT-PADERU,Paderu (District Headquarters),పాడేరు (జిల్లా కేంద్రం),Paderu,పాడేరు,531024,18.0833,82.6667,https://allurisitharamaraju.ap.gov.in,draft_pending_go_confirmation
+mdl-pedabayalu,asr-district,DRAFT-PEDABAYALU,Pedabayalu,పెదబయలు,Pedabayalu,పెదబయలు,531040,18.1872,82.5015,https://allurisitharamaraju.ap.gov.in,draft_pending_go_confirmation

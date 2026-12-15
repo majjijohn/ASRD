@@ -1,0 +1,10 @@
+{
+  "name": "ASR Public Directory",
+  "short_name": "ASR Directory",
+  "description": "Bilingual civic information directory for Alluri Sitharama Raju (ASR) District, Andhra Pradesh.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#0f3d5e",
+  "icons": []
+}

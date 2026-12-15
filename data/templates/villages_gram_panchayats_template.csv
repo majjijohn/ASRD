@@ -1,0 +1,3 @@
+gram_panchayat_id,mandal_id,official_gp_code,official_name_en,official_name_te,village_coverage,office_address,public_phone,source_url
+# Example row:
+# gp-paderu-01,mdl-paderu,GP-001,Paderu Gram Panchayat,పాడేరు గ్రామ పంచాయతీ,"Paderu, nearby hamlets",Main Road Paderu,Not published,https://allurisitharamaraju.ap.gov.in

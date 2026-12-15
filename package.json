@@ -1,0 +1,20 @@
+{
+  "name": "asr-public-directory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ASR Public Directory — Independent district civic information directory for Alluri Sitharama Raju (ASR) District, Andhra Pradesh",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm --workspace=apps/web run build",
+    "start": "npm --workspace=apps/api run start",
+    "seed": "npm --workspace=apps/api run seed",
+    "test": "npm --workspace=apps/api run test && npm --workspace=apps/web run test"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
