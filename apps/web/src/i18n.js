@@ -2,6 +2,11 @@ export const translations = {
   en: {
     appName: 'ASR Public Directory',
     appSubtitle: 'Alluri Sitharama Raju (ASR) District • Civic Information Directory',
+    portalTopRegion: 'Andhra Pradesh • Alluri Sitharama Raju (ASR) District (Paderu)',
+    portalBadge: 'Independent Civic Portal',
+    skipToContent: 'Skip to main content',
+    officialRefLabel: 'District Portal Reference:',
+    footerPortalNote: 'Independent bilingual civic information directory for Alluri Sitharama Raju (ASR) District, Headquarters: Paderu (PIN 531024).',
     home: 'Home',
     mandals: 'Mandals',
     gramPanchayats: 'Gram Panchayats',
@@ -93,6 +98,11 @@ export const translations = {
   te: {
     appName: 'ASR పబ్లిక్ డైరెక్టరీ',
     appSubtitle: 'అల్లూరి సీతారామరాజు (ASR) జిల్లా • ప్రజా సంస్థల సమాచార డైరెక్టరీ',
+    portalTopRegion: 'ఆంధ్రప్రదేశ్ • అల్లూరి సీతారామరాజు (ASR) జిల్లా (పాడేరు)',
+    portalBadge: 'స్వతంత్ర పౌర సమాచార పోర్టల్',
+    skipToContent: 'ప్రధాన కంటెంట్‌కు వెళ్ళండి',
+    officialRefLabel: 'జిల్లా పోర్టల్ సూచన:',
+    footerPortalNote: 'అల్లూరి సీతారామరాజు (ASR) జిల్లా (ప్రధాన కార్యాలయం: పాడేరు - 531024) కోసం స్వతంత్ర ద్విభాషా పౌర సమాచార డైరెక్టరీ.',
     home: 'హోమ్',
     mandals: 'మండలాలు',
     gramPanchayats: 'గ్రామ పంచాయతీలు',

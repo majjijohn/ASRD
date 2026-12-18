@@ -1,4 +1,51 @@
 /**
+ * Original district civic emblem SVG for the ASR Public Directory portal.
+ * Depicts a civic dome & pillars, a 12-spoke wheel motif, and Eastern Ghats hills.
+ */
+export function GovtEmblem({ size = 54, className = '' }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 64 64"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+      role="img"
+      aria-label="ASR District Civic Portal Emblem"
+    >
+      {/* Outer tricolor-inspired civic ring */}
+      <circle cx="32" cy="32" r="30" fill="#FFFFFF" stroke="#0B2E59" strokeWidth="2.4" />
+      <path d="M9 17 A27 27 0 0 1 55 17" stroke="#FF9933" strokeWidth="3" strokeLinecap="round" />
+      <path d="M9 47 A27 27 0 0 0 55 47" stroke="#138808" strokeWidth="3" strokeLinecap="round" />
+      <circle cx="32" cy="32" r="24" fill="#F8FAFC" stroke="#D97706" strokeWidth="1.2" strokeDasharray="2.5 2" />
+
+      {/* 12-spoke civic wheel motif at crown */}
+      <circle cx="32" cy="17.5" r="5.5" stroke="#0B2E59" strokeWidth="1.5" fill="#EFF6FF" />
+      <circle cx="32" cy="17.5" r="1.3" fill="#0B2E59" />
+      <path
+        d="M32 12V23M26.5 17.5H37.5M28.1 13.6L35.9 21.4M35.9 13.6L28.1 21.4"
+        stroke="#0B2E59"
+        strokeWidth="0.95"
+      />
+
+      {/* Civic Secretariat / District Bhavan facade */}
+      <path d="M21 29.5L32 24.5L43 29.5H21Z" fill="#0B2E59" />
+      <rect x="20" y="29.5" width="24" height="2.2" rx="0.8" fill="#D97706" />
+      <rect x="22.5" y="32" width="2.5" height="9" fill="#0B2E59" />
+      <rect x="28" y="32" width="2.5" height="9" fill="#0B2E59" />
+      <rect x="33.5" y="32" width="2.5" height="9" fill="#0B2E59" />
+      <rect x="39" y="32" width="2.5" height="9" fill="#0B2E59" />
+      <rect x="18.5" y="41" width="27" height="2.6" rx="1" fill="#0B2E59" />
+
+      {/* Eastern Ghats hills & valley base */}
+      <path d="M13 47C18 42.5 23 42.5 28 46C33 49 38 42.5 44 44.5C47 45.5 49.5 47 51 47.5" stroke="#138808" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M17 50.5C22 48.5 27 51.5 32 49.5C37 47.5 42 51 47 49.5" stroke="#0284C7" strokeWidth="1.6" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+/**
  * Uniform inline SVG icons for primary navigation tabs and civic categories.
  */
 function SvgFrame({ size = 16, children }) {

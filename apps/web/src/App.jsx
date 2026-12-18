@@ -12,7 +12,7 @@ import {
 import { AdminDashboard } from './components/AdminDashboard.jsx';
 import { AnimatedBackground } from './components/AnimatedBackground.jsx';
 import { CorrectionModal } from './components/CorrectionModal.jsx';
-import { CategoryIcon, NavIcon } from './components/Icons.jsx';
+import { CategoryIcon, GovtEmblem, NavIcon } from './components/Icons.jsx';
 import { LoginPage } from './components/LoginPage.jsx';
 import { MapView } from './components/MapView.jsx';
 import { pickText, translations } from './i18n.js';
@@ -244,75 +244,100 @@ export function App() {
   }
 
   return (
-    <div className="app-root">
-      <AnimatedBackground />
+    <div className="app-root app-root-portal">
       <div className="app-shell">
+        <div className="govt-tricolor-strip" aria-hidden="true" />
+        <div className="govt-utility-bar">
+          <div className="govt-utility-inner">
+            <div className="govt-utility-left">
+              <a href="#main-content" className="skip-link">
+                {t.skipToContent}
+              </a>
+              <span className="utility-sep" aria-hidden="true">|</span>
+              <span>{t.portalTopRegion}</span>
+            </div>
+            <div className="govt-utility-right">
+              <span className="portal-badge-pill">{t.portalBadge}</span>
+              <button
+                type="button"
+                className="utility-lang-btn"
+                onClick={() => setLang(lang === 'en' ? 'te' : 'en')}
+              >
+                {lang === 'en' ? 'తెలుగు' : 'English'}
+              </button>
+            </div>
+          </div>
+        </div>
+
         <div className="disclaimer-bar">
-        {lang === 'te' ? meta?.disclaimer?.te : meta?.disclaimer?.en || 'Independent civic information directory.'}
-      </div>
-
-      {offlineMode && <div className="offline-bar">{t.offlineModeBanner}</div>}
-
-      <header className="topbar">
-        <div className="topbar-inner">
-          <div className="topbar-brand">
-            <h1 className="brand-title">{t.appName}</h1>
-            <p className="brand-sub">{t.appSubtitle}</p>
-          </div>
-          <div className="topbar-actions">
-            <span className="user-pill">{appUser.username || appUser.fullName}</span>
-            <button
-              type="button"
-              className="btn btn-sm"
-              onClick={handleSyncOffline}
-            >
-              {t.syncOffline}
-            </button>
-            <button
-              type="button"
-              className="btn btn-sm"
-              onClick={() => setLang(lang === 'en' ? 'te' : 'en')}
-            >
-              {lang === 'en' ? 'తెలుగు' : 'English'}
-            </button>
-            <button
-              type="button"
-              className="btn btn-sm btn-danger"
-              onClick={handleAppLogout}
-            >
-              {t.logoutBtn}
-            </button>
-          </div>
+          {lang === 'te' ? meta?.disclaimer?.te : meta?.disclaimer?.en || 'Independent civic information directory.'}
         </div>
-      </header>
 
-      <nav className="nav-tabs" aria-label="Primary">
-        <div className="nav-tabs-inner">
-          {[
-            ['home', t.home],
-            ['mandals', t.mandals],
-            ['gramPanchayats', t.gramPanchayats],
-            ['schools', t.schools],
-            ['directory', t.directory],
-            ['map', t.mapView],
-            ['admin', t.adminPortal]
-          ].map(([key, label]) => (
-            <button
-              key={key}
-              type="button"
-              className={`nav-btn ${view === key ? 'active' : ''}`}
-              onClick={() => setView(key)}
-            >
-              <span className="nav-icon">
-                <NavIcon name={key} />
-              </span>
-              <span>{label}</span>
-            </button>
-          ))}
-        </div>
-      </nav>
+        {offlineMode && <div className="offline-bar">{t.offlineModeBanner}</div>}
 
-      <main className="container">
+        <header className="topbar">
+          <div className="topbar-inner">
+            <div className="topbar-brand">
+              <GovtEmblem size={60} className="topbar-emblem" />
+              <div className="topbar-brand-text">
+                <h1 className="brand-title">{t.appName}</h1>
+                <p className="brand-sub">{t.appSubtitle}</p>
+              </div>
+            </div>
+            <div className="topbar-actions">
+              <span className="user-pill">{appUser.username || appUser.fullName}</span>
+              <button
+                type="button"
+                className="btn btn-sm"
+                onClick={handleSyncOffline}
+              >
+                {t.syncOffline}
+              </button>
+              <button
+                type="button"
+                className="btn btn-sm"
+                onClick={() => setLang(lang === 'en' ? 'te' : 'en')}
+              >
+                {lang === 'en' ? 'తెలుగు' : 'English'}
+              </button>
+              <button
+                type="button"
+                className="btn btn-sm btn-danger"
+                onClick={handleAppLogout}
+              >
+                {t.logoutBtn}
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <nav className="nav-tabs" aria-label="Primary">
+          <div className="nav-tabs-inner">
+            {[
+              ['home', t.home],
+              ['mandals', t.mandals],
+              ['gramPanchayats', t.gramPanchayats],
+              ['schools', t.schools],
+              ['directory', t.directory],
+              ['map', t.mapView],
+              ['admin', t.adminPortal]
+            ].map(([key, label]) => (
+              <button
+                key={key}
+                type="button"
+                className={`nav-btn ${view === key ? 'active' : ''}`}
+                onClick={() => setView(key)}
+              >
+                <span className="nav-icon">
+                  <NavIcon name={key} />
+                </span>
+                <span>{label}</span>
+              </button>
+            ))}
+          </div>
+        </nav>
+
+        <main id="main-content" className="container">
         {syncStatus && (
           <div className="card" style={{ padding: '0.6rem 1rem', background: '#edf9f1', borderColor: '#8ad4a9' }}>
             {syncStatus}
@@ -802,7 +827,14 @@ export function App() {
                 </select>
                 <select
                   value={selectedCategory}
-                  onChange={(e) => setSelectedCategory(e.target.value)}
+                  onChange={(e) => {
+                    const category = e.target.value;
+                    setSelectedCategory(category);
+                    if (category === 'gram_panchayat') {
+                      setGpPageSearch('');
+                      setView('gramPanchayats');
+                    }
+                  }}
                   style={{ flex: '1 1 180px' }}
                 >
                   <option value="">{t.allCategories}</option>
@@ -999,6 +1031,29 @@ export function App() {
           />
         )}
       </main>
+
+      <footer className="govt-footer">
+        <div className="govt-footer-inner">
+          <div className="govt-footer-brand">
+            <GovtEmblem size={44} />
+            <div>
+              <strong>{t.appName}</strong>
+              <p>{t.footerPortalNote}</p>
+            </div>
+          </div>
+          <div className="govt-footer-meta">
+            <div>
+              {t.officialRefLabel}{' '}
+              <a href="https://allurisitharamaraju.ap.gov.in" target="_blank" rel="noreferrer">
+                allurisitharamaraju.ap.gov.in
+              </a>
+            </div>
+            <div className="govt-footer-disclaimer">
+              {lang === 'te' ? meta?.disclaimer?.te : meta?.disclaimer?.en || 'Independent civic information directory.'}
+            </div>
+          </div>
+        </div>
+      </footer>
 
       {correctionTarget && (
         <CorrectionModal

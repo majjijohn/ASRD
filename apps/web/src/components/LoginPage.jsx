@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { apiRequest } from '../api.js';
+import { GovtEmblem } from './Icons.jsx';
 
 /**
  * Glassmorphic entry authentication page supporting standard username/password
@@ -116,10 +117,18 @@ export function LoginPage({ onLoginSuccess, lang, setLang, t }) {
   return (
     <div className="login-page-wrap">
       <div className="card login-card">
+        <div className="govt-tricolor-strip login-tricolor" aria-hidden="true" />
+        <div className="login-region-bar">
+          <span>{t.portalTopRegion}</span>
+          <span className="portal-badge-pill">{t.portalBadge}</span>
+        </div>
         <div className="login-top-row">
-          <div>
-            <h1 className="login-title">{t.appName}</h1>
-            <p className="muted" style={{ margin: '0.15rem 0 0' }}>{t.appSubtitle}</p>
+          <div className="login-brand-lockup">
+            <GovtEmblem size={54} className="login-emblem" />
+            <div>
+              <h1 className="login-title">{t.appName}</h1>
+              <p className="muted" style={{ margin: '0.15rem 0 0' }}>{t.appSubtitle}</p>
+            </div>
           </div>
           <button
             type="button"
@@ -329,6 +338,10 @@ export function LoginPage({ onLoginSuccess, lang, setLang, t }) {
             </button>
           </form>
         )}
+
+        <div className="login-govt-footer">
+          {t.footerPortalNote}
+        </div>
       </div>
     </div>
   );
